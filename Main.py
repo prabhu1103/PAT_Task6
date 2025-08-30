@@ -130,7 +130,7 @@
 #         extra = 50 if self.helmet_included else 0
 #         return self.rental_rate * duration + extra
 
-# # Subclass Truck
+
 # class Truck(Vehicle):
 #     def __init__(self, model, rental_rate, capacity_tons):
 #         super().__init__(model, rental_rate)
